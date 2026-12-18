@@ -4,343 +4,445 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Danna Paulina Ochoa · Portafolio</title>
-<meta name="claude:search" content="Portafolio personal de una desarrolladora front-end y diseñadora UI/UX, en español. Reúne sus proyectos web y móviles con tecnologías y enlaces, y cada proyecto abre una galería con capturas de todas sus páginas, más habilidades, experiencia, educación y contacto. Estilo pastel de pastelería con cuadros vichy, tonos crema, durazno, rosa y verde.">
+<meta name="claude:search" content="Portafolio personal animado de una desarrolladora front-end y diseñadora UI/UX, en español. Abre con una intro animada, muestra sus proyectos web y móviles con galerías de capturas de cada página, habilidades, experiencia, educación y contacto. Estilo editorial moderno con tipografía grande, fondo claro, rosa intenso y amarillo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-/* Paleta tomada del portafolio en Canva: crema, durazno, rosa, verde y café */
-:root{color-scheme:light dark;--bg:light-dark(#fbf1df,#241915);--card:light-dark(#fffaf1,#31231d);--ink:light-dark(#5a2f24,#f6e6d4);--soft:light-dark(#7d5548,#d9bfae);--peach:light-dark(#f4a04a,#f2a65a);--pink:light-dark(#f6b3a6,#c97c70);--green:light-dark(#b7cf94,#7f9a5e);--gold:light-dark(#f7d98a,#5a4526);--line:light-dark(#ecd9bd,#4a362d)}
+/* Estilo editorial: blanco roto, tinta casi negra, rosa intenso y amarillo de acento */
+:root{color-scheme:light dark;--bg:light-dark(#f6f4f1,#121014);--ink:light-dark(#141216,#f3efe9);--mute:light-dark(#5d5862,#b3acb8);--card:light-dark(#ffffff,#1d1a20);--line:light-dark(#e2ddd6,#2e2a33);--pink:#ff3d7f;--yel:#ffd84d;--ease:cubic-bezier(.2,.8,.2,1)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.05;margin:0;font-weight:700}
-h2{font-size:clamp(32px,5vw,48px);margin-bottom:28px}
-a{color:inherit}
-img{display:block;max-width:100%}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Manrope,sans-serif;line-height:1.05;margin:0;font-weight:700}
+h2{font-size:clamp(34px,5.5vw,64px);letter-spacing:-.02em}
+a{color:inherit}img{display:block;max-width:100%}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
-section{padding:80px 0}
-.gingham{background-color:var(--gold);background-image:repeating-linear-gradient(0deg,transparent 0 14px,light-dark(#fbe9b8,#4a3820) 14px 28px),repeating-linear-gradient(90deg,transparent 0 14px,light-dark(#f2c96a,#6b5230) 14px 28px);background-blend-mode:multiply}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink)}
+section{padding:110px 0}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink);transition:transform .3s var(--ease),background .3s,color .3s}
+.btn:hover{transform:translateY(-3px)}
 .btn.main{background:var(--ink);color:var(--bg)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--peach);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.btn.main:hover{background:var(--pink);border-color:var(--pink);color:#fff}
+a:focus-visible,button:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
 <style>
-header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
-.logo{font-family:Fredoka,sans-serif;font-weight:700;font-size:22px;text-decoration:none}
-.logo span{color:var(--peach)}
-nav{display:flex;gap:4px;overflow-x:auto}
-nav a{flex:none;text-decoration:none;font-weight:700;padding:10px 12px;border-radius:999px}
-nav a:hover{background:var(--card)}
-@media(max-width:700px){nav a:not(.cta){display:none}}
-nav .cta{background:var(--peach);color:#4a2418}
+#intro{position:fixed;inset:0;z-index:50;background:var(--ink);color:var(--bg);display:flex;flex-direction:column;justify-content:space-between;padding:28px;transition:transform 1s var(--ease) .1s}
+#intro.out{transform:translateY(-100%)}
+#intro .big{font:800 clamp(52px,14vw,200px)/.9 Unbounded,sans-serif;letter-spacing:-.04em;overflow:hidden;display:flex}
+#intro .big span{display:inline-block;transform:translateY(110%);animation:up .8s var(--ease) forwards}
+#intro .big span.dot{color:var(--pink)}
+#intro .bot{display:flex;justify-content:space-between;align-items:end;font-weight:700}
+#intro .num{font:700 clamp(40px,8vw,96px)/1 Unbounded,sans-serif;color:var(--yel)}
+@keyframes up{to{transform:none}}
+@media (prefers-reduced-motion:reduce){#intro{display:none}}
 </style>
+<div id="intro" aria-hidden="true">
+  <span>Portafolio · 2026</span>
+  <div>
+    <div class="big" id="introName"></div>
+    <div class="bot"><span>Front-End · UI/UX</span><span class="num" id="introNum">0</span></div>
+  </div>
+</div>
+
+<style>
+#bar{position:fixed;top:0;left:0;height:4px;width:100%;background:var(--pink);transform-origin:left;transform:scaleX(0);z-index:30}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{font:800 20px Unbounded,sans-serif;text-decoration:none;letter-spacing:-.02em}
+.logo span{color:var(--pink)}
+nav{display:flex;gap:2px;align-items:center}
+nav a{text-decoration:none;font-weight:700;font-size:15px;padding:10px 14px;border-radius:999px;transition:background .25s}
+nav a:hover{background:var(--line)}
+nav .cta{background:var(--ink);color:var(--bg)}
+nav .cta:hover{background:var(--pink);color:#fff}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--mute)}
+.live i{width:9px;height:9px;border-radius:50%;background:#2bd67b;box-shadow:0 0 0 0 #2bd67b88;animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 9px #2bd67b00}100%{box-shadow:0 0 0 0 #2bd67b00}}
+@media(max-width:860px){.live{display:none}}
+@media(max-width:640px){nav a:not(.cta){display:none}}
+</style>
+<div id="bar"></div>
 <header>
   <div class="wrap">
-    <a class="logo" href="#inicio">Paulina<span>.</span></a>
+    <a class="logo" href="#inicio">paulina<span>.</span>dev</a>
+    <span class="live"><i></i>Disponible para proyectos</span>
     <nav aria-label="Secciones">
-      <a href="#sobre">Sobre mí</a>
       <a href="#proyectos">Proyectos</a>
+      <a href="#sobre">Sobre mí</a>
       <a href="#experiencia">Experiencia</a>
-      <a href="#educacion">Educación</a>
       <a class="cta" href="#contacto">Contacto</a>
     </nav>
   </div>
 </header>
 
 <style>
-#inicio{padding:56px 0 72px;position:relative}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;align-items:center}
-.hero h1{font-size:clamp(40px,6vw,72px);letter-spacing:-.5px}
-.hero h1 em{font-style:normal;color:var(--peach);display:block}
-.role{font-weight:700;font-size:18px;margin:18px 0 10px;color:var(--soft)}
-.hero p.intro{font-size:18px;max-width:34em;margin:0 0 28px}
+#inicio{padding:56px 0 80px}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:center}
+.hero h1{font-size:clamp(46px,7.4vw,104px);font-weight:800;letter-spacing:-.045em;line-height:.95}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(105%);transition:transform 1s var(--ease)}
+.ready .hero h1 .ln>span{transform:none}
+.hero h1 .ln:nth-child(2)>span{transition-delay:.12s}
+.hero h1 .ln:nth-child(3)>span{transition-delay:.24s;color:var(--pink)}
+.hero .sub{opacity:0;transform:translateY(20px);transition:all .9s var(--ease) .45s}
+.ready .hero .sub{opacity:1;transform:none}
+.role{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 18px}
+.role span{font-weight:700;font-size:14px;padding:7px 14px;border-radius:999px;border:1.5px solid var(--ink)}
+.role span:first-child{background:var(--yel);border-color:var(--yel);color:#141216}
+.hero p{font-size:19px;max-width:32em;margin:0 0 30px;color:var(--mute)}
 .actions{display:flex;flex-wrap:wrap;gap:12px}
-.stack3{position:relative;aspect-ratio:5/4}
-.shot{position:absolute;margin:0;background:#fff;padding:30px 10px 10px;border-radius:10px;box-shadow:0 14px 30px rgba(90,47,36,.22)}
-.shot img{border-radius:4px;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top}
-.shot b{position:absolute;left:12px;top:5px;font:600 14px Fredoka,sans-serif;color:#5a2f24}
-.s1{width:72%;left:0;top:4%;transform:rotate(-4deg)}
-.s2{width:62%;right:0;top:30%;transform:rotate(3deg)}
-.s3{width:56%;left:10%;bottom:0;transform:rotate(-1.5deg)}
-.stamp{position:absolute;right:4%;top:-2%;width:112px;aspect-ratio:1;border-radius:50%;background:var(--pink);display:grid;place-items:center;text-align:center;font:700 15px/1.15 Fredoka,sans-serif;color:#5a2f24;transform:rotate(10deg);box-shadow:0 6px 0 var(--ink)}
-.stamp big{display:block;font-size:34px}
-@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.stack3{max-width:560px;width:100%;margin:0 auto}}
-@media(max-width:560px){.stamp{width:78px;font-size:12px;right:-2%;top:-8%}.stamp big{font-size:24px}}
+.deck{position:relative;aspect-ratio:4/3.4;perspective:1200px}
+.deck figure{position:absolute;inset:16% 4% auto;margin:0;border-radius:18px;overflow:hidden;background:var(--card);box-shadow:0 30px 60px -20px rgba(20,18,22,.45);transition:transform 1s var(--ease),opacity 1s var(--ease),filter 1s;transform-origin:50% 100%}
+.deck figure img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.deck figcaption{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;font-weight:700;font-size:15px}
+.deck figcaption b{font:700 12px Manrope;padding:4px 10px;border-radius:999px;background:var(--pink);color:#fff}
+.deck .p0{transform:translateY(0) scale(1);z-index:4}
+.deck .p1{transform:translateY(-13%) scale(.92);z-index:3;filter:brightness(.92)}
+.deck .p2{transform:translateY(-25%) scale(.84);z-index:2;filter:brightness(.84)}
+.deck .p3{transform:translateY(-34%) scale(.78);z-index:1;opacity:0}
+.deck .gone{transform:translateY(40%) rotate(-8deg) scale(1.02);opacity:0;z-index:5}
+.sticker{position:absolute;right:0;bottom:4%;z-index:6;width:130px;aspect-ratio:1;border-radius:50%;background:var(--yel);color:#141216;display:grid;place-items:center;font:800 13px/1.2 Unbounded,sans-serif;text-align:center;animation:spin 16s linear infinite}
+.sticker b{display:block;font-size:34px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sticker span{display:block;animation:spin 16s linear infinite reverse}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.deck{max-width:600px;width:100%;margin:10px auto 0}}
+@media(max-width:560px){.sticker{width:96px;font-size:11px}.sticker b{font-size:24px}}
 </style>
-<section id="inicio" class="gingham-edge">
+<section id="inicio">
   <div class="wrap hero">
     <div>
-      <h1>Danna Paulina <em>Ochoa Espinoza</em></h1>
-      <p class="role">Desarrolladora Front-End · Diseño UI/UX</p>
-      <p class="intro">Me encanta transformar ideas en interfaces funcionales y visualmente atractivas, cuidando cada detalle desde el diseño hasta el código, con creatividad, usabilidad y buenas prácticas de desarrollo web.</p>
-      <div class="actions">
-        <a class="btn main" href="#proyectos">Ver proyectos</a>
-        <a class="btn" href="#contacto">Trabajemos juntos</a>
+      <h1><span class="ln"><span>Danna</span></span><span class="ln"><span>Paulina</span></span><span class="ln"><span>Ochoa.</span></span></h1>
+      <div class="sub">
+        <div class="role"><span>Front-End</span><span>Diseño UI/UX</span><span>Ingeniería en Software</span></div>
+        <p>Transformo ideas en interfaces funcionales y atractivas, cuidando cada detalle desde la investigación y el diseño hasta el código.</p>
+        <div class="actions">
+          <a class="btn main" href="#proyectos">Ver proyectos ↓</a>
+          <a class="btn" href="#contacto">Trabajemos juntos</a>
+        </div>
       </div>
     </div>
-    <div class="stack3" aria-label="Capturas de algunos proyectos">
-      <figure class="shot s1"><img src="img/seoul-hero.webp" alt="Página de inicio de Seoul Market"><b>Seoul Market</b></figure>
-      <figure class="shot s2"><img src="img/pasteleria.webp" alt="Sitio web de la Pastelería Gourmet"><b>Pastelería Gourmet</b></figure>
-      <figure class="shot s3"><img src="img/ciqno.webp" alt="Sitio web de Ciqno Studio"><b>Ciqno Studio</b></figure>
-      <div class="stamp"><span><big>6</big>proyectos</span></div>
-    </div>
+    <div class="deck" id="deck" aria-label="Capturas de proyectos que van rotando"></div>
   </div>
 </section>
-<div class="gingham" style="height:28px" aria-hidden="true"></div>
 
 <style>
-.about{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.box{border-radius:22px;padding:26px;color:#4a2418}
-.box h3{font-size:24px;margin-bottom:16px}
-.box ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
-.box li{background:rgba(255,255,255,.55);padding:6px 12px;border-radius:999px;font-weight:700;font-size:15px}
-.box ol{margin:0;padding:0;list-style:none;counter-reset:s}
-.box ol li{display:flex;gap:10px;align-items:center;background:none;padding:5px 0;font-size:16px}
-.box ol li::before{counter-increment:s;content:counter(s);width:28px;height:28px;flex:none;border-radius:50%;background:#4a2418;color:#fbf1df;display:grid;place-items:center;font-size:14px}
-.b1{background:#f4a04a}.b2{background:#f6b3a6}.b3{background:#b7cf94}
-.lang{font-size:17px}
-.lang p{margin:0 0 12px}
-@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+.mw{overflow:hidden;padding:14px 0}
+.marq{background:var(--yel);color:#141216;overflow:hidden;border-block:2px solid #141216;transform:rotate(-1.5deg);margin:0 -20px}
+.marq div{display:flex;width:max-content;animation:mq 32s linear infinite}
+.marq span{font:700 clamp(22px,3vw,34px) Unbounded,sans-serif;padding:16px 0;white-space:nowrap}
+.marq span::after{content:"✦";color:var(--pink);margin:0 28px}
+@keyframes mq{to{transform:translateX(-50%)}}
 </style>
-<section id="sobre">
-  <div class="wrap">
-    <h2>Sobre mí</h2>
-    <div class="about">
-      <div class="box b1">
-        <h3>Herramientas</h3>
-        <ul><li>Figma</li><li>Visual Studio Code</li><li>GitHub</li><li>Canva</li><li>Adobe XD</li><li>Photoshop</li><li>Android Studio</li><li>XAMPP</li><li>MySQL Workbench</li><li>Django</li></ul>
-      </div>
-      <div class="box b2">
-        <h3>Proceso de trabajo</h3>
-        <ol><li>Investigación</li><li>Wireframe</li><li>Diseño UI</li><li>Desarrollo</li><li>Pruebas</li></ol>
-      </div>
-      <div class="box b3 lang">
-        <h3>Idiomas</h3>
-        <p><b>Español</b> · nativo</p>
-        <p><b>Inglés</b> · intermedio</p>
-      </div>
-    </div>
-  </div>
-</section>
+<div class="mw" aria-hidden="true"><div class="marq"><div id="marq"></div></div></div>
 
 <style>
-#habilidades{padding-top:0}
-.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 48px}
-.sk{display:grid;grid-template-columns:7em minmax(0,1fr) 3em;align-items:center;gap:12px;font-weight:700}
-.sk .bar{height:14px;background:var(--gold);border-radius:999px;overflow:hidden}
-.sk .bar i{display:block;height:100%;background:var(--ink);border-radius:999px}
-.sk span:last-child{text-align:end;color:var(--soft)}
-@media(max-width:700px){.skills{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="habilidades">
-  <div class="wrap">
-    <h2>Habilidades</h2>
-    <div class="skills" id="skills"></div>
-  </div>
-</section>
-
-<style>
-#proyectos{background:var(--card);border-block:2px solid var(--line)}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
-.proj{background:var(--bg);border:2px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
-.proj .pic{aspect-ratio:16/9;background:#fff;overflow:hidden;position:relative;border:0;padding:0;cursor:zoom-in;width:100%;font:inherit}
-.peek{position:absolute;right:12px;bottom:12px;background:var(--ink);color:var(--bg);font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px;opacity:.92}
-.proj .pic img{transition:transform .4s}.proj .pic:hover img{transform:scale(1.03)}
-.links .open{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:0 16px;border-radius:999px;border:0;background:var(--peach);color:#4a2418;cursor:pointer}
-.proj .pic img{width:100%;height:100%;object-fit:cover;object-position:top}
-.proj .pic.fit img{object-fit:contain;object-position:center}
-.proj .pic.duo{display:grid;grid-template-columns:1fr 1fr;background:#0d1a3a}
-.proj .pic.duo img{object-fit:cover;object-position:center}
-.proj .body{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
-.proj h3{font-size:26px}
-.proj .meta{font-weight:700;color:var(--peach);font-size:14px}
-.proj p{margin:0}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
-.tags span{font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--gold);color:light-dark(#5a2f24,#f6e6d4)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:56px}
+.head p{max-width:26em;color:var(--mute);margin:0}
+.plist{display:grid;gap:90px}
+.pj{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:center}
+.pj:nth-child(even) .shot{order:2}
+.shot{position:relative;border-radius:22px;overflow:hidden;background:var(--card);border:0;padding:0;cursor:zoom-in;aspect-ratio:16/10;width:100%;box-shadow:0 30px 60px -30px rgba(20,18,22,.5)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;transform:scale(1.08);transition:transform 1.2s var(--ease)}
+.pj.in .shot img{transform:scale(1)}
+.shot:hover img{transform:scale(1.05)!important}
+.shot.fit img{object-fit:contain;object-position:center;background:#fff}
+.shot.duo{display:grid;grid-template-columns:1fr 1fr;background:#0d1a3a}
+.shot.duo img{object-position:center}
+.shot .peek{position:absolute;left:16px;bottom:16px;display:flex;align-items:center;gap:8px;background:var(--ink);color:var(--bg);font-weight:700;font-size:14px;padding:9px 16px;border-radius:999px;transform:translateY(8px);opacity:.92;transition:transform .4s var(--ease),background .3s}
+.shot:hover .peek{transform:none;background:var(--pink);color:#fff}
+.pj .kind{font-weight:700;font-size:14px;color:var(--pink)}
+.pj h3{font-size:clamp(28px,3.4vw,44px);letter-spacing:-.02em;margin:10px 0 16px}
+.pj p{margin:0 0 18px;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:22px}
+.tags span{font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;border:1.5px solid var(--line)}
 .links{display:flex;flex-wrap:wrap;gap:10px}
-.links a{font-weight:700;font-size:15px;min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none}
-.links a.alt{background:none;color:var(--ink);border:2px solid var(--ink)}
-.kda{height:100%;background:radial-gradient(circle at 30% 30%,#ff4fa3 0,#7a1fa2 45%,#14051f 100%);display:grid;place-items:center;color:#fff}
-.kda strong{font:700 clamp(56px,10vw,96px)/1 Fredoka,sans-serif;letter-spacing:2px;text-shadow:3px 0 #00e5ff,-3px 0 #ff4fa3}
-.kda small{display:block;text-align:center;font-weight:700;letter-spacing:.5px;opacity:.85}
-@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.links a,.links button{font:inherit;font-weight:700;font-size:15px;min-height:46px;display:inline-flex;align-items:center;padding:0 20px;border-radius:999px;text-decoration:none;cursor:pointer;border:2px solid var(--ink);background:none;color:var(--ink);transition:all .3s var(--ease)}
+.links .open{background:var(--ink);color:var(--bg)}
+.links a:hover,.links button:hover{background:var(--pink);border-color:var(--pink);color:#fff;transform:translateY(-2px)}
+@media(max-width:860px){.pj{grid-template-columns:minmax(0,1fr);gap:24px}.pj:nth-child(even) .shot{order:0}.plist{gap:64px}}
 </style>
 <section id="proyectos">
   <div class="wrap">
-    <h2>Proyectos</h2>
-    <div class="grid" id="grid"></div>
+    <div class="head rv"><h2>Proyectos</h2><p>Seis proyectos web y móviles. Haz clic en cualquier imagen para recorrer todas sus páginas.</p></div>
+    <div class="plist" id="plist"></div>
   </div>
 </section>
 
 <style>
-.time{display:grid;gap:16px}
-.row{display:grid;grid-template-columns:90px minmax(0,1fr) minmax(0,1.4fr);gap:20px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:999px;padding:12px 28px 12px 12px}
-.yr{width:78px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font:700 20px Fredoka,sans-serif;color:#4a2418}
-.row h3{font-size:21px}
-.row p{margin:0;color:var(--soft)}
-@media(max-width:760px){.row{grid-template-columns:70px minmax(0,1fr);border-radius:22px;padding:16px}.yr{width:64px;font-size:17px}.row p{grid-column:1/-1}}
+#sobre{background:var(--ink);color:var(--bg)}
+#sobre .head p{color:color-mix(in srgb,var(--bg) 70%,transparent)}
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}
+.sk{display:grid;gap:18px}
+.sk div{display:grid;grid-template-columns:7em minmax(0,1fr) 3.2em;gap:14px;align-items:center;font-weight:700}
+.sk .tr{height:10px;border-radius:999px;background:color-mix(in srgb,var(--bg) 15%,transparent);overflow:hidden}
+.sk .tr i{display:block;height:100%;width:0;border-radius:999px;background:var(--pink);transition:width 1.4s var(--ease)}
+.sk.in .tr i{width:var(--w)}
+.sk div span:last-child{text-align:end;color:var(--yel);font-family:Unbounded,sans-serif;font-size:15px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 40px;padding:0;list-style:none}
+.tools li{padding:8px 16px;border-radius:999px;border:1.5px solid color-mix(in srgb,var(--bg) 30%,transparent);font-weight:700;font-size:15px;transition:background .3s,color .3s}
+.tools li:hover{background:var(--yel);color:#141216}
+.ab h3{font-size:20px;margin-bottom:18px;color:var(--yel)}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:s;margin-bottom:40px}
+.steps div{position:relative;padding-top:20px;font-weight:700;font-size:15px}
+.steps div::before{content:"";position:absolute;top:0;left:0;height:4px;width:0;background:var(--pink);border-radius:9px;transition:width .6s var(--ease)}
+.steps.in div::before{width:100%}
+.steps div:nth-child(2)::before{transition-delay:.15s}.steps div:nth-child(3)::before{transition-delay:.3s}.steps div:nth-child(4)::before{transition-delay:.45s}.steps div:nth-child(5)::before{transition-delay:.6s}
+.langs{display:flex;gap:28px;flex-wrap:wrap;font-weight:700}
+.langs span{color:color-mix(in srgb,var(--bg) 65%,transparent);font-weight:600}
+@media(max-width:860px){.ab{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="sobre">
+  <div class="wrap">
+    <div class="head rv"><h2>Sobre mí</h2><p>Estudio Ingeniería en Software y me enfoco en el front-end y el diseño de interfaces centradas en el usuario.</p></div>
+    <div class="ab">
+      <div class="rv">
+        <h3>Herramientas</h3>
+        <ul class="tools"><li>Figma</li><li>Visual Studio Code</li><li>GitHub</li><li>Canva</li><li>Adobe XD</li><li>Photoshop</li><li>Android Studio</li><li>Laragon</li><li>MySQL Workbench</li><li>Django</li></ul>
+        <h3>Proceso de trabajo</h3>
+        <div class="steps rv"><div>Investigación</div><div>Wireframe</div><div>Diseño UI</div><div>Desarrollo</div><div>Pruebas</div></div>
+        <h3>Idiomas</h3>
+        <div class="langs"><div>Español <span>nativo</span></div><div>Inglés <span>intermedio</span></div></div>
+      </div>
+      <div class="rv">
+        <h3>Lenguajes</h3>
+        <div class="sk rv" id="sk"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tl{position:relative;display:grid;gap:22px;padding-left:44px}
+.tl::before{content:"";position:absolute;left:12px;top:8px;bottom:8px;width:3px;background:var(--line);border-radius:9px}
+.tl::after{content:"";position:absolute;left:12px;top:8px;width:3px;height:var(--p,0%);max-height:calc(100% - 16px);background:var(--pink);border-radius:9px;transition:height .2s linear}
+.ev{position:relative;display:grid;grid-template-columns:7em minmax(0,1fr);gap:24px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 28px}
+.ev::before{content:"";position:absolute;left:-40px;top:30px;width:19px;height:19px;border-radius:50%;background:var(--bg);border:4px solid var(--pink)}
+.ev .y{font:800 30px Unbounded,sans-serif;color:var(--pink)}
+.ev h3{font-size:20px;margin-bottom:6px}
+.ev p{margin:0;color:var(--mute)}
+@media(max-width:600px){.ev{grid-template-columns:minmax(0,1fr);gap:6px}}
 </style>
 <section id="experiencia">
   <div class="wrap">
-    <h2>Experiencia</h2>
-    <div class="time" id="time"></div>
+    <div class="head rv"><h2>Experiencia</h2></div>
+    <div class="tl" id="tl"></div>
   </div>
 </section>
 
 <style>
 #educacion{padding-top:0}
-.edu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.ed{border-radius:22px;padding:24px;color:#4a2418}
-.ed .when{font:700 15px Fredoka,sans-serif;opacity:.8}
-.ed h3{font-size:22px;margin:6px 0 10px}
-.ed p{margin:0}
+.edu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.ed{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;transition:transform .4s var(--ease),border-color .3s}
+.ed:hover{transform:translateY(-6px);border-color:var(--pink)}
+.ed .w{font-weight:700;font-size:14px;color:var(--pink)}
+.ed h3{font-size:19px;margin:10px 0}
+.ed p{margin:0;color:var(--mute);font-size:16px}
+.ed.first{background:var(--yel);border-color:var(--yel);color:#141216}
+.ed.first p,.ed.first .w{color:#141216}
 @media(max-width:860px){.edu{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.edu{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="educacion">
   <div class="wrap">
-    <h2>Educación y certificados</h2>
+    <div class="head rv"><h2>Educación</h2></div>
     <div class="edu" id="edu"></div>
   </div>
 </section>
 
-<div class="gingham" style="height:28px" aria-hidden="true"></div>
 <style>
-#contacto{background:var(--ink);color:var(--bg)}
-.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
-#contacto h2{font-size:clamp(40px,6vw,68px);margin:0}
-#contacto h2 span{color:var(--peach);display:block}
-.clist{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.clist a{display:flex;flex-direction:column;padding:14px 20px;border-radius:18px;background:rgba(255,255,255,.08);text-decoration:none;overflow-wrap:anywhere}
-.clist a:hover{background:rgba(255,255,255,.16)}
-.clist small{font-weight:700;color:var(--peach)}
-footer{text-align:center;padding:24px;font-size:14px;color:var(--soft)}
-@media(max-width:760px){.contact{grid-template-columns:minmax(0,1fr)}}
+#contacto{background:var(--pink);color:#fff;padding:120px 0 60px}
+#contacto h2{font-size:clamp(56px,13vw,180px);font-weight:800;letter-spacing:-.05em;line-height:.9;margin-bottom:48px}
+#contacto h2 span{display:block;color:#141216}
+.cl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;border-top:2px solid #fff}
+.cl a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 4px;border-bottom:2px solid #fff;text-decoration:none;font-weight:700;font-size:clamp(17px,2vw,22px);overflow-wrap:anywhere;transition:padding .35s var(--ease),background .3s,color .3s}
+.cl a small{display:block;font-size:13px;opacity:.8}
+.cl a::after{content:"→";font-size:26px;transition:transform .35s var(--ease)}
+.cl a:hover{padding-inline:18px;background:#141216}
+.cl a:hover::after{transform:translateX(6px) rotate(-45deg)}
+footer{background:#141216;color:#f3efe9;text-align:center;padding:26px;font-size:14px}
+@media(max-width:760px){.cl{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="contacto">
-  <div class="wrap contact">
-    <h2>Trabajemos <span>juntos</span></h2>
-    <ul class="clist">
-      <li><a href="mailto:paulina.8a.espinoza@gmail.com"><small>Correo</small>paulina.8a.espinoza@gmail.com</a></li>
-      <li><a href="tel:+523328238120"><small>Teléfono</small>+52 33 2823 8120</a></li>
-      <li><a href="https://github.com/PaulinaOchoaE" target="_blank" rel="noopener"><small>GitHub</small>github.com/PaulinaOchoaE</a></li>
-      <li><a href="https://www.linkedin.com/in/danna-paulina-ochoa-espinoza-a83396284/" target="_blank" rel="noopener"><small>LinkedIn</small>linkedin.com/in/danna-paulina-ochoa-espinoza</a></li>
-    </ul>
+  <div class="wrap">
+    <h2 class="rv">Hablemos<span>de tu proyecto</span></h2>
+    <div class="cl rv">
+      <a href="mailto:paulina.8a.espinoza@gmail.com"><span><small>Correo</small>paulina.8a.espinoza@gmail.com</span></a>
+      <a href="tel:+523328238120"><span><small>Teléfono</small>+52 33 2823 8120</span></a>
+      <a href="https://github.com/PaulinaOchoaE" target="_blank" rel="noopener"><span><small>GitHub</small>PaulinaOchoaE</span></a>
+      <a href="https://www.linkedin.com/in/danna-paulina-ochoa-espinoza-a83396284/" target="_blank" rel="noopener"><span><small>LinkedIn</small>Danna Paulina Ochoa Espinoza</span></a>
+    </div>
   </div>
 </section>
+<footer>© 2026 Danna Paulina Ochoa Espinoza</footer>
 
 <style>
-#lb{position:fixed;inset:0;z-index:20;background:#241915;color:#fbf1df;display:none;flex-direction:column}
-#lb.on{display:flex}
-#lb header{position:static;background:none;border:0}
+#lb{position:fixed;inset:0;z-index:40;background:#141216;color:#f3efe9;display:none;flex-direction:column}
+#lb.on{display:flex;animation:fade .35s var(--ease)}
+@keyframes fade{from{opacity:0}}
 #lb .top{display:flex;align-items:center;gap:16px;padding:14px 20px}
-#lb h3{font-size:22px;flex:1}
-#lb .count{font-weight:700;opacity:.8}
-#lb button{font:inherit;font-weight:700;cursor:pointer;border:0;border-radius:999px;min-height:44px;min-width:44px}
-#lb .x{background:#fbf1df;color:#4a2418;font-size:22px}
+#lb h3{font-size:20px;flex:1}
+#lb .count{font-weight:700;color:var(--yel)}
+#lb .ext{font-weight:700;font-size:14px;color:#f3efe9;text-decoration:none;padding:10px 16px;border-radius:999px;border:1.5px solid #f3efe955}
+#lb .ext:hover{background:var(--pink);border-color:var(--pink)}
+.lv .frame{width:min(1280px,100%);height:calc(100vh - 210px);border-radius:14px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.chrome{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#e9e6e1;color:#5d5862;font-size:13px;font-weight:600}
+.chrome i{width:11px;height:11px;border-radius:50%;background:#cfcac3}.chrome i:first-child{background:#ff5f57}.chrome i:nth-child(2){background:#febc2e}.chrome i:nth-child(3){background:#28c840}
+.chrome span{margin-left:10px;background:#fff;border-radius:999px;padding:3px 12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lv iframe{flex:1;border:0;width:100%;background:#fff}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#2bd67b;margin-right:8px;box-shadow:0 0 0 0 #2bd67b88;animation:ping 2s infinite;vertical-align:middle}
+@media(max-width:600px){#lb .ext{display:none}}
+#lb button{font:inherit;font-weight:700;cursor:pointer;border:0;border-radius:999px;min-height:46px;min-width:46px}
+#lb .x{background:#f3efe9;color:#141216;font-size:22px}
 .track{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .track::-webkit-scrollbar{display:none}
-.track figure{flex:0 0 100%;scroll-snap-align:center;margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:0 64px}
-.track img{max-width:100%;max-height:calc(100vh - 190px);object-fit:contain;border-radius:10px;box-shadow:0 20px 50px rgba(0,0,0,.5);background:#fff}
-.track figcaption{font:600 17px Fredoka,sans-serif}
-.nav2{position:absolute;top:50%;transform:translateY(-50%);background:#fbf1df;color:#4a2418;font-size:22px}
-.prev{left:12px}.next{right:12px}
+.track figure{flex:0 0 100%;scroll-snap-align:center;margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:0 70px}
+.track img{max-width:100%;max-height:calc(100vh - 200px);object-fit:contain;border-radius:12px;background:#fff}
+.track figcaption{font:600 16px Unbounded,sans-serif}
+.nav2{position:absolute;top:50%;transform:translateY(-50%);background:#f3efe9;color:#141216;font-size:22px}
+.prev{left:14px}.next{right:14px}
 .tabs{display:flex;gap:8px;overflow-x:auto;padding:12px 20px 18px;justify-content:center}
-.tabs button{flex:none;background:rgba(251,241,223,.12);color:#fbf1df;padding:0 16px}
-.tabs button[aria-current=true]{background:#f4a04a;color:#4a2418}
-@media(max-width:600px){.track figure{padding:0 12px}.nav2{top:auto;bottom:74px;transform:none}.tabs{justify-content:flex-start}}
+.tabs button{flex:none;background:#2a262e;color:#f3efe9;padding:0 18px}
+.tabs button[aria-current=true]{background:var(--pink);color:#fff}
+@media(max-width:600px){.track figure{padding:0 12px}.nav2{top:auto;bottom:78px;transform:none}.tabs{justify-content:flex-start}}
 </style>
 <div id="lb" role="dialog" aria-modal="true" aria-labelledby="lbt">
-  <div class="top"><h3 id="lbt"></h3><span class="count" id="lbc"></span><button class="x" id="lbx" aria-label="Cerrar">×</button></div>
+  <div class="top"><h3 id="lbt"></h3><a class="ext" id="lbe" target="_blank" rel="noopener" hidden>Abrir en otra pestaña ↗</a><span class="count" id="lbc"></span><button class="x" id="lbx" aria-label="Cerrar">×</button></div>
   <div class="track" id="track"></div>
   <button class="nav2 prev" id="lbp" aria-label="Página anterior">‹</button>
   <button class="nav2 next" id="lbn" aria-label="Página siguiente">›</button>
   <div class="tabs" id="tabs"></div>
 </div>
-<footer>© 2026 Danna Paulina Ochoa Espinoza</footer>
 
 <script>
 {
-const skills=[["HTML",95],["JavaScript",88],["Java",89],["Python",77],["C#",81],["Kotlin",78],["SQL",73],["PHP",85]];
-document.getElementById('skills').innerHTML=skills.map(([n,v])=>`<div class="sk"><span>${n}</span><div class="bar" role="img" aria-label="${n} ${v}%"><i style="width:${v}%"></i></div><span>${v}%</span></div>`).join('');
+const $=id=>document.getElementById(id);
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const projects=[
- {t:"Seoul Market",m:"Tienda en línea · Diseño multimedia, Tecmilenio",
-  d:"Tienda en línea de skincare, maquillaje y ropa coreana para mujeres en México. Hice la investigación de usuarios (dos personas), los wireframes, el diseño UI y el desarrollo, con un carrito de compras y un catálogo que se lee desde una base de datos MySQL a través de una API en PHP.",
-  img:'<img src="img/seoul-makeup.webp" alt="Página de maquillaje de Seoul Market">',
+ {t:"Seoul Market",m:"Tienda en línea · Diseño multimedia",cover:"seoul/makeup",
+  d:"Tienda en línea de skincare, maquillaje y ropa coreana para mujeres en México. Hice la investigación de usuarios, los wireframes, el diseño UI y el desarrollo, con carrito de compras y un catálogo que viene de una base de datos MySQL.",
   tags:["HTML","CSS","JavaScript","PHP","MySQL","UX research"],
+  live:"https://paulinaochoae.github.io/Mipresentacion/Home.html",
   pages:[["Inicio","seoul/inicio"],["Skincare","seoul/skincare"],["Makeup","seoul/makeup"],["Clothing","seoul/clothing"],["About","seoul/about"],["Blog","seoul/blog"]],
-  links:[["Ver sitio","https://paulinaochoae.github.io/Mipresentacion/Home.html"],["Presentación del proceso","https://paulinaochoae.github.io/Mipresentacion/",1]]},
- {t:"K/DA · Historia, integrantes y música",m:"Sitio web con Django",
-  d:"Sitio dinámico sobre el grupo virtual K/DA: historia, personajes, artistas que les dan voz, canciones y un quiz interactivo. Modelé la base de datos con relaciones entre artistas, personajes y canciones, y creé un comando para cargar los datos iniciales.",
-  img:'<img src="img/kda/inicio.webp" alt="Página de inicio del sitio K/DA">',
+  links:[["Ver sitio","https://paulinaochoae.github.io/Mipresentacion/Home.html"],["Proceso de diseño","https://paulinaochoae.github.io/Mipresentacion/"]]},
+ {t:"K/DA",m:"Sitio web con Django",cover:"kda/inicio",
+  d:"Sitio sobre el grupo virtual K/DA: historia, personajes, artistas que les dan voz, canciones y un quiz interactivo. Modelé la base de datos con relaciones entre artistas, personajes y canciones, y creé un comando para cargar los datos.",
   tags:["Python","Django","HTML","CSS","JavaScript","SQLite"],
+  live:"kda/index.html",
   pages:[["Inicio","kda/inicio"],["Historia","kda/historia"],["Personajes","kda/personajes"],["Canciones","kda/canciones"],["Artistas","kda/artistas"],["Quiz","kda/quiz"]],
-  links:[["Ver sitio","kda/index.html"],["Ver código","https://github.com/PaulinaOchoaE/Portafolio-PaginaWeb_KDA",1]]},
- {t:"Sitio web · Pastelería Gourmet",m:"2025 · Desarrollo web",
+  links:[["Ver sitio","kda/index.html"],["Ver código","https://github.com/PaulinaOchoaE/Portafolio-PaginaWeb_KDA"]]},
+ {t:"Pastelería Gourmet",m:"2025 · Sitio web",cover:"pasteleria/inicio",
   d:"Sitio web para una pastelería con diseño responsivo, para que la experiencia sea igual en cualquier dispositivo. El catálogo de pasteles se muestra de forma atractiva y el contacto con los clientes es simple e inmediato.",
-  img:'<img src="img/pasteleria-menu.webp" alt="Menú de pasteles del sitio de la pastelería">',
-  tags:["HTML","CSS","JavaScript","Diseño responsivo"],
+  tags:["HTML","CSS","JavaScript","Responsivo"],
   pages:[["Inicio","pasteleria/inicio"],["Menú de pasteles","pasteleria/menu"]]},
- {t:"App móvil · Pastelería",m:"2024 · Android",
-  d:"Aplicación Android en Java para una pastelería. Muestra el catálogo de productos y una galería, y facilita la interacción con el cliente, con una navegación simple e intuitiva en cada pantalla.",
-  img:'<img src="img/app-1.webp" alt="Pantalla del catálogo de la app"><img src="img/app-2.webp" alt="Pantalla de la galería de pasteles">',duo:1,
+ {t:"App de pastelería",m:"2024 · Android",duo:["app-1","app-2"],
+  d:"Aplicación Android en Java para una pastelería. Muestra el catálogo de productos y una galería, y facilita la interacción con el cliente con una navegación simple en cada pantalla.",
   tags:["Java","Android Studio","UI móvil"],
   pages:[["Catálogo","app/catalogo"],["Galería","app/galeria"]]},
- {t:"Ciqno Studio",m:"2026 · Semestre empresarial",
+ {t:"Ciqno Studio",m:"2026 · Semestre empresarial",cover:"ciqno/inicio",
   d:"Desarrollo full-stack de la página web de un estudio de contenido audiovisual: HTML para la estructura y PHP para la lógica del servidor, aplicando principios de UI/UX en un entorno profesional real.",
-  img:'<img src="img/ciqno-2.webp" alt="Sección de proyectos del sitio de Ciqno Studio">',
   tags:["HTML","CSS","PHP","UI/UX"],
   pages:[["Inicio","ciqno/inicio"],["Proyectos","ciqno/proyectos"],["Testimonios y contacto","ciqno/contacto"]]},
- {t:"ArtistProject",m:"Tienda en línea de arte",
+ {t:"ArtistProject",m:"Tienda en línea de arte",cover:"artist",fit:1,
   d:"Tienda en línea para la venta de obras de arte. Trabajé el diseño UI/UX y el desarrollo, integré una API para ampliar las funciones de la plataforma y di protagonismo a la galería sin complicar la compra.",
-  img:'<img src="img/artist.webp" alt="Página de servicios de ArtistProject">',fit:1,
   tags:["HTML","CSS","JavaScript","API","UI/UX"],
   pages:[["Servicios","artist"]]}
 ];
-document.getElementById('grid').innerHTML=projects.map((p,i)=>`<article class="proj">
-<button class="pic${p.fit?' fit':''}${p.duo?' duo':''}" data-p="${i}" aria-label="Ver las páginas de ${p.t}">${p.img}<span class="peek">Ver ${p.pages.length>1?p.pages.length+' páginas':'página'}</span></button>
-<div class="body"><span class="meta">${p.m}</span><h3>${p.t}</h3><p>${p.d}</p>
-<div class="links"><button class="open" data-p="${i}">Ver ${p.pages.length>1?'las '+p.pages.length+' páginas':'la página'}</button>${(p.links||[]).map(([l,u,a])=>`<a${a?' class="alt"':''} href="${u}" target="_blank" rel="noopener">${l}</a>`).join('')}</div>
-<div class="tags">${p.tags.map(x=>`<span>${x}</span>`).join('')}</div></div></article>`).join('');
 
-const time=[["2024","#f4a04a","Desarrollo de app · Pastelería Android","Aplicación para una pastelería enfocada en mostrar el catálogo de productos y facilitar la interacción con los clientes."],
-["2025","#f6b3a6","Sitio web · Pastelería","Sitio con HTML, CSS y JavaScript, diseño responsivo y enfoque en la experiencia de usuario."],
-["2026","#b7cf94","Diseño UI/UX · Ciqno Studio","Diseño y desarrollo de la página web del estudio, con una interfaz funcional, atractiva y centrada en el usuario."]];
-document.getElementById('time').innerHTML=time.map(([y,c,h,p])=>`<div class="row"><div class="yr" style="background:${c}">${y}</div><h3>${h}</h3><p>${p}</p></div>`).join('');
+/* Intro */
+const name="Paulina";
+$('introName').innerHTML=[...name].map((c,i)=>`<span style="animation-delay:${i*.06}s">${c}</span>`).join('')+`<span class="dot" style="animation-delay:${name.length*.06}s">.</span>`;
+const start=()=>document.body.classList.add('ready');
+if(still){$('intro').remove();start();}
+else{
+  let n=0;const num=$('introNum');
+  const tick=setInterval(()=>{n=Math.min(100,n+Math.ceil(Math.random()*9));num.textContent=n;
+    if(n>=100){clearInterval(tick);setTimeout(()=>{$('intro').classList.add('out');start();setTimeout(()=>$('intro').remove(),1200);},250);}},38);
+}
 
-const edu=[["2023 – 2027","#f4a04a","Ingeniería en Software","Formación universitaria enfocada en desarrollo de software y diseño de interfaces centradas en el usuario."],
-["2023","#f6b3a6","Certificado en Figma","Diseño y prototipado de interfaces aplicando principios de UI/UX."],
-["2024","#b7cf94","Certificado en Python","Programación con enfoque en lógica de desarrollo y automatización de procesos."],
-["2024 – actualmente","#f4a04a","Aplicaciones Móviles · Android","Desarrollo de apps móviles nativas para el ecosistema Android."],
-["2025","#f6b3a6","AWS Data Engineering","Diseño y manejo de infraestructuras de datos en la nube."],
-["2026","#b7cf94","Inteligencia Artificial","Fundamentos y aplicaciones de IA aplicadas al desarrollo de software."]];
-document.getElementById('edu').innerHTML=edu.map(([w,c,h,p])=>`<div class="ed" style="background:${c}"><span class="when">${w}</span><h3>${h}</h3><p>${p}</p></div>`).join('');
+/* Hero deck */
+const deckItems=[["seoul/makeup","Seoul Market"],["kda/inicio","K/DA"],["pasteleria","Pastelería Gourmet"],["ciqno","Ciqno Studio"]];
+const deck=$('deck');
+deck.innerHTML=deckItems.map(([f,l],i)=>`<figure class="p${i}"><img src="img/${f}.webp" alt="Captura de ${l}"><figcaption>${l}<b>Ver ↓</b></figcaption></figure>`).join('')+`<div class="sticker"><span><b>6</b>proyectos<br>web y móvil</span></div>`;
+let order=[0,1,2,3];
+const figs=[...deck.querySelectorAll('figure')];
+const paint=()=>order.forEach((f,pos)=>{figs[f].className='p'+pos;});
+if(!still)setInterval(()=>{if(document.hidden)return;const top=order[0];figs[top].className='gone';
+  setTimeout(()=>{order.push(order.shift());paint();},550);},3200);
+deck.onclick=()=>$('proyectos').scrollIntoView({behavior:still?'auto':'smooth'});
 
-const lb=document.getElementById('lb'),track=document.getElementById('track'),tabs=document.getElementById('tabs'),lbc=document.getElementById('lbc');
+/* Marquee */
+const tech=["HTML","CSS","JavaScript","PHP","MySQL","Python","Django","Java","Kotlin","Figma","UI/UX","Android"];
+$('marq').innerHTML=[...tech,...tech].map(t=>`<span>${t}</span>`).join('');
+
+/* Projects */
+$('plist').innerHTML=projects.map((p,i)=>{
+  const pic=p.duo?p.duo.map(f=>`<img src="img/${f}.webp" alt="Pantalla de ${p.t}">`).join(''):`<img src="img/${p.cover}.webp" alt="Captura de ${p.t}">`;
+  const np=p.pages.length;
+  return `<article class="pj rv">
+  <button class="shot${p.fit?' fit':''}${p.duo?' duo':''}" data-p="${i}" aria-label="Ver las páginas de ${p.t}">${pic}<span class="peek">${p.live?'<i class="dot"></i>Probar en vivo':'Ver '+(np>1?np+' páginas':'página')} ↗</span></button>
+  <div><span class="kind">${p.m}</span><h3>${p.t}</h3><p>${p.d}</p>
+  <div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join('')}</div>
+  <div class="links"><button class="open" data-p="${i}">${p.live?'Probar en vivo':'Ver '+(np>1?'las '+np+' páginas':'la página')}</button>${(p.links||[]).map(([l,u])=>`<a href="${u}" target="_blank" rel="noopener">${l} ↗</a>`).join('')}</div></div></article>`;}).join('');
+
+/* Skills */
+const skills=[["HTML",95],["Java",89],["JavaScript",88],["PHP",85],["C#",81],["Kotlin",78],["Python",77],["SQL",73]];
+$('sk').innerHTML=skills.map(([n,v])=>`<div><span>${n}</span><span class="tr" role="img" aria-label="${n} ${v}%"><i style="--w:${v}%"></i></span><span data-v="${v}">${still?v:0}%</span></div>`).join('');
+
+/* Timeline */
+const time=[["2024","Desarrollo de app · Pastelería Android","Aplicación para una pastelería enfocada en mostrar el catálogo de productos y facilitar la interacción con los clientes."],
+["2025","Sitio web · Pastelería","Sitio con HTML, CSS y JavaScript, diseño responsivo y enfoque en la experiencia de usuario."],
+["2026","Diseño UI/UX · Ciqno Studio","Diseño y desarrollo de la página web del estudio, con una interfaz funcional, atractiva y centrada en el usuario."]];
+$('tl').innerHTML=time.map(([y,h,p])=>`<div class="ev rv"><span class="y">${y}</span><div><h3>${h}</h3><p>${p}</p></div></div>`).join('');
+
+/* Education */
+const edu=[["2023 – 2027","Ingeniería en Software","Formación universitaria enfocada en desarrollo de software y diseño de interfaces centradas en el usuario."],
+["2023","Certificado en Figma","Diseño y prototipado de interfaces aplicando principios de UI/UX."],
+["2024","Certificado en Python","Programación con enfoque en lógica de desarrollo y automatización de procesos."],
+["2024 – actualmente","Aplicaciones móviles · Android","Desarrollo de apps móviles nativas para el ecosistema Android."],
+["2025","AWS Data Engineering","Diseño y manejo de infraestructuras de datos en la nube."],
+["2026","Inteligencia Artificial","Fundamentos y aplicaciones de IA aplicadas al desarrollo de software."]];
+$('edu').innerHTML=edu.map(([w,h,p],i)=>`<div class="ed rv${i?'':' first'}" style="transition-delay:${(i%3)*.1}s"><span class="w">${w}</span><h3>${h}</h3><p>${p}</p></div>`).join('');
+
+/* Reveal on scroll */
+const countUp=el=>{const v=+el.dataset.v,t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1400);el.textContent=Math.round(v*(1-(1-k)**3))+'%';if(k<1)requestAnimationFrame(f);};requestAnimationFrame(f);};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  if(e.target.id==='sk'&&!still)e.target.querySelectorAll('[data-v]').forEach(countUp);io.unobserve(e.target);}),{threshold:.18});
+document.querySelectorAll('.rv').forEach(el=>{if(still)el.classList.add('in');else io.observe(el);});
+
+/* Scroll progress + timeline fill */
+const bar=$('bar'),tl=$('tl');
+const onScroll=()=>{const h=document.documentElement;bar.style.transform=`scaleX(${h.scrollTop/((h.scrollHeight-h.clientHeight)||1)})`;
+  const r=tl.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight*.7-r.top)/r.height));tl.style.setProperty('--p',(p*100)+'%');};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* Gallery viewer */
+const lb=$('lb'),track=$('track'),tabs=$('tabs'),lbc=$('lbc');
 let cur=0,n=0,last=null;
-const go=k=>{k=Math.max(0,Math.min(n-1,k));track.children[k]?.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});};
-const mark=k=>{cur=k;lbc.textContent=n>1?`${k+1} / ${n}`:'';[...tabs.children].forEach((b,j)=>b.setAttribute('aria-current',j===k));document.getElementById('lbp').hidden=k===0;document.getElementById('lbn').hidden=k===n-1;};
+const go=k=>{k=Math.max(0,Math.min(n-1,k));track.children[k]?.scrollIntoView({behavior:still?'auto':'smooth',inline:'center',block:'nearest'});};
+const mark=k=>{cur=k;lbc.textContent=n>1?`${k+1} / ${n}`:'';[...tabs.children].forEach((b,j)=>b.setAttribute('aria-current',j===k));$('lbp').hidden=k===0;$('lbn').hidden=k===n-1;};
 const open=i=>{const p=projects[i];last=document.activeElement;n=p.pages.length;
- document.getElementById('lbt').textContent=p.t;
- track.innerHTML=p.pages.map(([l,f])=>`<figure><img src="img/${f}.webp" alt="${p.t}: ${l}" loading="lazy"><figcaption>${l}</figcaption></figure>`).join('');
- tabs.innerHTML=n>1?p.pages.map(([l],j)=>`<button data-k="${j}">${l}</button>`).join(''):'';
- lb.classList.add('on');document.body.style.overflow='hidden';track.scrollLeft=0;mark(0);document.getElementById('lbx').focus();};
-const close=()=>{lb.classList.remove('on');document.body.style.overflow='';last?.focus();};
-document.getElementById('grid').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b)open(+b.dataset.p);});
-document.getElementById('lbx').onclick=close;
-document.getElementById('lbp').onclick=()=>go(cur-1);
-document.getElementById('lbn').onclick=()=>go(cur+1);
+  $('lbt').textContent=p.t;
+  const sl=(p.live?[["En vivo",null]]:[]).concat(p.pages);n=sl.length;
+  track.innerHTML=sl.map(([l,f])=>f?`<figure><img src="img/${f}.webp" alt="${p.t}: ${l}" loading="lazy"><figcaption>${l}</figcaption></figure>`
+    :`<figure class="lv"><div class="frame"><div class="chrome"><i></i><i></i><i></i><span>${p.live.replace('https://','')}</span></div><iframe src="${p.live}" title="${p.t} en vivo" loading="lazy"></iframe></div><figcaption><i class="dot"></i>Sitio en vivo: navégalo aquí mismo</figcaption></figure>`).join('');
+  tabs.innerHTML=n>1?sl.map(([l],j)=>`<button data-k="${j}">${l}</button>`).join(''):'';
+  const e=$('lbe');e.hidden=!p.live;if(p.live)e.href=p.live;
+  lb.classList.add('on');document.body.style.overflow='hidden';track.scrollLeft=0;mark(0);$('lbx').focus();};
+const close=()=>{lb.classList.remove('on');track.innerHTML='';document.body.style.overflow='';last?.focus();};
+$('plist').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b)open(+b.dataset.p);});
+$('lbx').onclick=close;$('lbp').onclick=()=>go(cur-1);$('lbn').onclick=()=>go(cur+1);
 tabs.onclick=e=>{const b=e.target.closest('[data-k]');if(b)go(+b.dataset.k);};
 track.addEventListener('scroll',()=>{const k=Math.round(track.scrollLeft/track.clientWidth);if(k!==cur)mark(k);},{passive:true});
-lb.addEventListener('click',e=>{if(e.target===lb||e.target.tagName==='FIGURE')close();});
+lb.addEventListener('click',e=>{if(e.target.tagName==='FIGURE')close();});
 addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1);});
 }
 </script>
