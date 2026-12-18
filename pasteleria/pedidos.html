@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Pedido</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 80%;
+            margin: 50px auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #FF7F32;
+        }
+
+        label {
+            font-size: 16px;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            background-color: #FF7F32;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        button:hover {
+            background-color: #e67e22;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Formulario de Pedido</h2>
+    <form action="#" method="POST">
+        <!-- Información del pastel -->
+        <label for="pastel">Pastel Elegido</label>
+        <input type="text" id="pastel" name="pastel" value="" readonly>
+
+        <!-- Información del cliente -->
+        <label for="cliente">Nombre del Cliente</label>
+        <input type="text" id="cliente" name="cliente" placeholder="Ingresa tu nombre" required>
+
+        <!-- Método de pago -->
+        <label for="pago">Método de Pago</label>
+        <select id="pago" name="pago" required>
+            <option value="tarjeta">Tarjeta de Crédito/Débito</option>
+            <option value="efectivo">Efectivo</option>
+            <option value="paypal">PayPal</option>
+        </select>
+
+        <!-- Botón para confirmar el pedido -->
+        <button type="submit">Confirmar Pedido</button>
+    </form>
+</div>
+
+<script>
+    // Obtener el pastel seleccionado desde la URL
+    const urlParams = new URLSearchParams(window.location.search);
+    const pastel = urlParams.get('pastel');
+
+    // Mostrar el pastel elegido en el formulario
+    document.getElementById('pastel').value = pastel.charAt(0).toUpperCase() + pastel.slice(1);
+</script>
+
+</body>
+</html>

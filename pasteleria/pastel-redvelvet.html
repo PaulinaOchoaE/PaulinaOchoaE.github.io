@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastel Red Velvet</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff8f5;
+        }
+
+        .navbar {
+            background-color: #FF7F32;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            display: flex;
+            align-items: center;
+            padding: 10px 20px;
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+        }
+
+        .navbar-brand img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+        }
+
+        .pastel {
+            max-width: 800px;
+            margin: 50px auto;
+            text-align: center;
+            padding: 30px;
+            border-radius: 15px;
+            background-color: #fff;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .pastel img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .nombre {
+            font-size: 36px;
+            margin-top: 20px;
+            color: #b03a2e;
+        }
+
+        .descripcion {
+            font-size: 20px;
+            margin: 20px 0;
+            color: #333;
+        }
+
+        .precio {
+            font-size: 24px;
+            font-weight: bold;
+            color: #27ae60;
+            margin-bottom: 30px;
+        }
+
+        .boton-pedido {
+            display: inline-block;
+            padding: 15px 30px;
+            font-size: 18px;
+            background-color: #e67e22;
+            color: white;
+            text-decoration: none;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            margin-top: 20px; /* Esto asegura que el botón quede al final */
+        }
+
+        .boton-pedido:hover {
+            background-color: #d35400;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Barra de navegación -->
+<div class="navbar">
+    <div class="navbar-brand">
+        <img src="https://i.pinimg.com/736x/8e/35/e2/8e35e2ff44600fc1b88d50cdfa9345b5.jpg" alt="Logo de la pastelería">
+    </div>
+</div>
+
+<!-- Contenido del pastel -->
+<div class="pastel">
+    <img src="https://i.pinimg.com/736x/df/36/87/df36871a5651b8051ff9ce858dff3e4e.jpg" alt="Pastel Red Velvet">
+    <div class="nombre">Pastel Red Velvet</div>
+    <div class="descripcion">
+        Clásico pastel Red Velvet con crema de queso.<br>
+        Su sabor único y su textura aterciopelada lo convierten en uno de los favoritos. Cada bocado ofrece una mezcla perfecta de dulzura y un ligero toque de cacao, coronado con un cremoso glaseado de queso crema.
+    </div>
+    <div class="precio">$35.00</div>
+    
+    <!-- Botón de pedidos al final de la descripción -->
+    <a href="pedidos.html" class="boton-pedido">Pedidos</a>
+</div>
+
+</body>
+</html>
